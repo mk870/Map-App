@@ -53,4 +53,4 @@ After Displaying the map, the user can mapulate the map on the settings dropdown
 ### **Productionization**
 ***
 In this step, I ran the npm run build command to build the application for production and deployed it on netlify.  
-**Live Application**: [NextGenMaps](https://nextgenmaps.netlify.app)
+**Live Application**: [NextGenMaps](https://map-app-nu-flame.vercel.app)
